@@ -1,0 +1,8 @@
+[2026-02-19 21:10:21] === Form submission started ===
+[2026-02-19 21:10:21] POST request received
+[2026-02-19 21:10:21] Form data: name=thermal, email=thaboswaba@gmail.com, subject=greeting
+[2026-02-19 21:10:21] Validation passed
+[2026-02-19 21:10:22] File saved: YES to /media/thermal/22C5-4910/Profile_Thermak/forms/../messages/2026-02-19_21-10-21_e9f8c8e6f27e1d7071ae28da873ccb7a.txt
+[2026-02-19 21:10:24] Formspree result: FAILED
+[2026-02-19 21:11:25] Local mail result: SUCCESS
+[2026-02-19 21:11:25] === Form submission completed successfully ===
